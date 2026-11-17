@@ -1,3 +1,12 @@
+> **官方在线 SaaS 工作台已上线：[JLC GLOBAL 嘉联创跨境 (jlcpro.cn)](https://jlcpro.cn/)**  
+> 由「博乐叔叔」基于 8 家俄罗斯跨境实战店铺打磨，支持 **1688 / 淘宝 / OZON 采集 → AI 俄语本地化与主图处理 → OZON / Wildberries / Yandex Market 多平台发布与利润看板**。  
+> - 免费免登录工具：[OZON / 俄罗斯跨境利润与体积重测算器](https://jlcpro.cn/calculator.html)  
+> - 实战文档：[1688 → OZON / WB / Yandex 铺货与避坑实战手册](https://jlcpro.cn/guide.html)
+
+
+
+
+
 # crossborder-ai-factory
 
 AI Factory 是本地运行的 1688 → Ozon 自动上架生产线。当前目标不是 ERP，而是把工作室真实采集商品稳定处理成可提交 Ozon 的商品资料与图片包。

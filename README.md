@@ -1,7 +1,17 @@
-> **官方在线 SaaS 工作台已上线：[JLC GLOBAL 嘉联创跨境 (jlcpro.cn)](https://jlcpro.cn/)**  
-> 由「博乐叔叔」基于 8 家俄罗斯跨境实战店铺打磨，支持 **1688 / 淘宝 / OZON 采集 → AI 俄语本地化与主图处理 → OZON / Wildberries / Yandex Market 多平台发布与利润看板**。  
-> - 免费免登录工具：[OZON / 俄罗斯跨境利润与体积重测算器](https://jlcpro.cn/calculator.html)  
-> - 实战文档：[1688 → OZON / WB / Yandex 铺货与避坑实战手册](https://jlcpro.cn/guide.html)
+> **极流跨境（JLCPro）官方在线工作台已上线：[https://jlcpro.cn](https://jlcpro.cn/) ｜ 官方网站：[https://jlcglobal.me](https://jlcglobal.me/)**  
+> 面向俄罗斯跨境卖家（Ozon上架 / 1688铺货 / Ozon利润计算 / Wildberries / Yandex Market）：支持多源采集、AI 俄语文案与 3:4 场景图（同账号多店 0 元复用）、27 万+ 蓝海选品词库、2027 22% 增值税体检与阶梯护绿标防亏调价。  
+> - 免费免登录工具：[2027 俄罗斯 22% 增值税与 OZON 利润测算器（jlcglobal.me）](https://jlcglobal.me/calculator.html)  
+> - 全店免费体检：[22% 税改盈亏生死体检（免登录可测前 5 爆款）](https://jlcpro.cn/#/tax-radar)  
+> - 免费 AI 技能包与本地只读 MCP：[open-seller-skill/README.md](open-seller-skill/README.md)（Claude / Cursor / Codex 零依赖即装即用）  
+> - 实战文档：[1688 到 OZON / WB / Yandex 铺货与避坑实战手册](https://jlcpro.cn/guide.html)
+>
+> | 能力项 | GitHub 社区版（本地运行） | 极流跨境云端工作台（[jlcpro.cn](https://jlcpro.cn/)） |
+> | :--- | :--- | :--- |
+> | 部署与体验 | 需自行配 Python / 代理 / API Key | 浏览器打开即用，新账号送 3 单免费体验 |
+> | 支持平台 | OZON 单店本地流水线 | OZON / Wildberries / Yandex 多平台多店矩阵 |
+> | 多店成品图 | 本地手动管理 | 同账号同品铺多家同平台店铺，成品图 0 元自动复用 |
+> | 22% 税改与护利 | 需自行算表 | 全店 22% 税改体检 + 阶梯护绿标调价 + 防跟卖预警 |
+> | 选品与限流 | 不含 | 27 万+ 蓝海词库 + 自动错峰避 429 限流断点续跑 |
 
 
 

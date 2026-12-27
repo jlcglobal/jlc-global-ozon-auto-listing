@@ -1,17 +1,19 @@
-> **极流跨境（JLCPro）官方在线工作台已上线：[https://jlcpro.cn](https://jlcpro.cn/) ｜ 官方网站：[https://jlcglobal.me](https://jlcglobal.me/)**  
-> 面向俄罗斯跨境卖家（Ozon上架 / 1688铺货 / Ozon利润计算 / Wildberries / Yandex Market）：支持多源采集、AI 俄语文案与 3:4 场景图（同账号多店 0 元复用）、27 万+ 蓝海选品词库、2027 22% 增值税体检与阶梯护绿标防亏调价。  
-> - 免费免登录工具：[2027 俄罗斯 22% 增值税与 OZON 利润测算器（jlcglobal.me）](https://jlcglobal.me/calculator.html)  
-> - 全店免费体检：[22% 税改盈亏生死体检（免登录可测前 5 爆款）](https://jlcpro.cn/#/tax-radar)  
-> - 免费 AI 技能包与本地只读 MCP：[open-seller-skill/README.md](open-seller-skill/README.md)（Claude / Cursor / Codex 零依赖即装即用）  
-> - 实战文档：[1688 到 OZON / WB / Yandex 铺货与避坑实战手册](https://jlcpro.cn/guide.html)
+> **极流跨境（JLCPro）国内官方门户（134+ 免费工具与百科页）：[https://jlcglobal.me](https://jlcglobal.me/) ｜ 云端工作台：[https://jlcpro.cn](https://jlcpro.cn/)**  
+> 面向俄罗斯跨境卖家（Ozon上架 / Wildberries / Yandex Market / 俄语选品核价）：支持多源一键采集、**0 变形混排俄语主图**、**0 原料费 6 秒动态视频封面**、官网级俄语富内容详情页（11254）、单品一键裂变 2 件/3 件家庭装、对手 1~3 星差评排雷反杀、**29.6 万+ 俄语蓝海词库**、2026 22% 增值税测算与微信总管早报批复。  
+> - 免费免登录查佣金：[2026 Ozon & Wildberries 官方全类目佣金大全（90+ 大类数千子类目）](https://jlcglobal.me/commissions/)  
+> - 免费免登录查报错：[Ozon / WB / Yandex 24 类高频上架报错急救词典（9048 / 8229 / 429 / RED 红灯）](https://jlcglobal.me/errors/)  
+> - 免费免登录查热词：[Ozon 俄语蓝海飙升热搜词每周公开榜](https://jlcglobal.me/trends/)  
+> - 免费免登录 3 大体验工具：[拖动对比 0 变形混排图 / 3 秒对手差评排雷 / 2 件装利润算账分享长图](https://jlcglobal.me/#try-free)  
+> - 免费税改测算：[2026 俄区 22% 增值税保本价测算器（jlcglobal.me）](https://jlcglobal.me/calculator.html)  
+> - 免费 AI 技能包与开源小工具：[open-seller-skill/README.md](open-seller-skill/README.md)（零依赖命令行查报错、算 2 件装抛重利润，Claude / Cursor / Codex 即装即用）
 >
 > | 能力项 | GitHub 社区版（本地运行） | 极流跨境云端工作台（[jlcpro.cn](https://jlcpro.cn/)） |
 > | :--- | :--- | :--- |
-> | 部署与体验 | 需自行配 Python / 代理 / API Key | 浏览器打开即用，新账号送 3 单免费体验 |
-> | 支持平台 | OZON 单店本地流水线 | OZON / Wildberries / Yandex 多平台多店矩阵 |
-> | 多店成品图 | 本地手动管理 | 同账号同品铺多家同平台店铺，成品图 0 元自动复用 |
-> | 22% 税改与护利 | 需自行算表 | 全店 22% 税改体检 + 阶梯护绿标调价 + 防跟卖预警 |
-> | 选品与限流 | 不含 | 27 万+ 蓝海词库 + 自动错峰避 429 限流断点续跑 |
+> | 部署与体验 | 需自行配 Python / 代理 / API Key | 浏览器打开即用，国内门户 [jlcglobal.me](https://jlcglobal.me/) 免登录畅玩免费工具 |
+> | 支持平台 | OZON 单店本地流水线 | OZON / Wildberries / Yandex 三平台多店矩阵 |
+> | 主图与动态视频 | 本地手动调用生图 | **真品 0 变形混排主图 + 0 原料费 6 秒动态视频封面 + 官网级富排版** |
+> | 跳出红灯与排雷 | 需自行算表 | **一键裂变 2 件/3 件装（含防漏发）+ 对手 1~3 星差评排雷反杀** |
+> | 选品与多店协同 | 不含 | **29.6 万+ 蓝海词库 + 同平台多店 0 元复用成品图 + 微信总管批复** |
 
 
 

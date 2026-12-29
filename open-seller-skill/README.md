@@ -25,8 +25,10 @@
 }
 ```
 
-## 更多极流跨境官方工具
-- 网页免登录 22% 税改测算器：https://jlcglobal.me/calculator.html
-- 全店 22% 税改盈亏体检（免登录可测前 5 爆款）：https://jlcpro.cn/#/tax-radar
-- 多店自动上架、AI 俄文图文 0 元复用与 27 万+ 蓝海选品（新账号免费体验 3 单）：https://jlcpro.cn
-- 官网首页：https://jlcglobal.me
+## 更多极流跨境官方工具与专栏
+- 免登录 22% 新税 + ¥135 运费断崖算账器：[jlcglobal.me/vat-check](https://jlcglobal.me/vat-check/?utm_source=github_oss&utm_medium=readme&utm_campaign=vat22)
+- 俄区跨境实战专栏（税改 / 定价 / 运营）：[jlcglobal.me/articles](https://jlcglobal.me/articles/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_guide)
+- Ozon / WB / Yandex 高频报错急救词典：[jlcglobal.me/errors](https://jlcglobal.me/errors/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_errors)
+- 官方全类目佣金大全：[jlcglobal.me/commissions](https://jlcglobal.me/commissions/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_commissions)
+- 俄语蓝海热搜词公开榜：[jlcglobal.me/trends](https://jlcglobal.me/trends/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_trends)
+- 极流跨境（JLCPro）AI 自动化上架与利润护航工作台：[jlcpro.cn](https://jlcpro.cn/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_main)

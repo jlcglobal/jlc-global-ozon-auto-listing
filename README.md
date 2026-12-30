@@ -1,11 +1,42 @@
-# crossborder-ai-factory · 极流跨境（JLCPro）俄区跨境开源上架与核价工具集
+# crossborder-ai-factory · 极流跨境（JLCPro）俄区跨境开源上架、核价与本地 MCP（v2.0）工具集
 
-> **面向 Ozon / Wildberries / Yandex Market 俄区跨境卖家的开源自动化上架流水线、离线核价 CLI 与 AI Agent Skill。**
+> **面向 Ozon / Wildberries / Yandex Market 俄区跨境卖家的开源自动化上架流水线、离线核价 CLI 与 2027 零依赖本地 MCP（5 大工具一键接入）。**
 >
-> - **免登录 22% 新税 + ¥135 运费断崖算账器**：[jlcglobal.me/vat-check](https://jlcglobal.me/vat-check/?utm_source=github_oss&utm_medium=readme&utm_campaign=vat22)（纯前端实时算账，零登录即查含税倒挂与跳档死区）
+> - **2027 最新版零依赖本地 MCP（v2.0 · 5 大工具）**：[open-seller-skill/README.md](open-seller-skill/README.md)（纯 Python 3 标准库离线运行，零 pip 依赖、零密钥，即拷即用接入 Claude Desktop / Cursor / Codex / Antigravity）
+> - **免绑店 30 秒体验出 8 张俄语精修图 & 全店自动护绿标上架**：[jlcpro.cn/?s=gh_mcp](https://jlcpro.cn/?s=gh_mcp)（极流跨境云端工作台，开箱即用多平台 AI 自动化上架与利润护航）
+> - **免登录 22% 新税 + ¥135 运费断崖算账器**：[jlcglobal.me/vat-check/?s=gh_mcp](https://jlcglobal.me/vat-check/?s=gh_mcp)（纯前端实时算账，零登录即查含税倒挂、退货不退税与跳档死区）
 > - **俄区跨境实战专栏与百科矩阵**：[实操文章专栏](https://jlcglobal.me/articles/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_guide) ｜ [高频报错急救词典](https://jlcglobal.me/errors/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_errors) ｜ [官方全类目佣金大全](https://jlcglobal.me/commissions/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_commissions) ｜ [俄语蓝海热搜词公开榜](https://jlcglobal.me/trends/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_trends)
-> - **极流跨境（JLCPro）云端工作台**：[jlcpro.cn](https://jlcpro.cn/?utm_source=github_oss&utm_medium=readme&utm_campaign=oss_main)（开箱即用的多平台 AI 自动化上架与利润护航工作台）
-> - **零依赖本地 CLI / AI 技能包**：[open-seller-skill/README.md](open-seller-skill/README.md)（Python 3 标准库实现，支持报错码查询、OGL 运费与 22% 税改离线测算，可接入 Claude Code / Cursor / Codex）
+
+---
+
+## 2027 最新版零依赖本地 MCP（5 大工具一键接入）
+
+无需注册账号、无需安装任何第三方 pip 包、零网络请求、零 API 密钥，只要本机有 Python 3.9+，即可把极流跨境 2027 俄区核价与避雷工具一键接入 **Claude Desktop / Cursor / Codex / Antigravity** 等兼容 MCP 的 AI 客户端：
+
+```json
+{
+  "mcpServers": {
+    "jlcpro-open-mcp": {
+      "command": "python3",
+      "args": ["/path/to/jlc-global-ozon-auto-listing/open-seller-skill/mcp_server.py"]
+    }
+  }
+}
+```
+
+> Windows 用户可将 `"command"` 改为 `"python"` 并将 `"args"` 替换为本地实际路径。完整参数与 CLI 用法见 [open-seller-skill/README.md](open-seller-skill/README.md)。
+
+| MCP 工具名 | 核心功能（纯本地只读，零服务器负载） | 适用场景 |
+| :--- | :--- | :--- |
+| **`jlc_calc_ogl_profit`** | OGL 官方 6 档精确运费 + 跨 ¥135/¥635 逐档联动求解、22% 增值税、清关后退货不退税损耗、自然单/广告单（DRR）双视角保本、¥135 断崖逃离价与超 200 欧（35%–40% 叠加关税）告警 | 精准核价、测算逃离死区价与退货税损 |
+| **`jlc_price_hike_plan`** | 单轮涨幅 ≤9.5% 护绿标阶梯涨价方案，自动标注停留在 ¥135 OGL 运费断崖死区的轮次 | 补税提价防掉绿标、防踩越涨越亏死区 |
+| **`jlc_crossborder_rules`** | 2027 最新公开实战红线速查（`vat_2027` / `green_badge` / `ads_sop` / `ogl_volumetric` / `wb_risks`） | 秒查 200 欧分界、退货税损、广告止损与野莓高拒收类目 |
+| **`jlc_preflight_listing_check`** | Ozon / Wildberries 上架前 7 维静态避雷体检（中/日韩残留、4180 禁售与营销词、尺重抛货、诚信标签/EAC、WB 高拒收、¥135 断崖与超 200 欧联动、富内容 11254 JSON 校验） | 上架前离线扫雷，提前拦住 4180 / 11254 与超限拒收 |
+| **`jlc_lookup_error_code`** | Ozon / WB 8 大高频报错急救字典（`9048` / `8229` / `10096` / `4180` / `11254` / `21841` / `429` / `RED`），支持精确查码与关键词检索 | 报错秒定位根因与标准修复方案 |
+
+> **从单品离线算账升级到全店自动出图上架**：
+> - 免费体验：**[jlcpro.cn/?s=gh_mcp](https://jlcpro.cn/?s=gh_mcp)**（免绑店 30 秒体验出 8 张俄语精修图 & 全店自动护绿标上架）
+> - 网页免登录算账：**[jlcglobal.me/vat-check/?s=gh_mcp](https://jlcglobal.me/vat-check/?s=gh_mcp)**（免登录 22% 税改算账器）
 
 ---
 
